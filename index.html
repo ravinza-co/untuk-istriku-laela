@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Untuk Istriku Laela, yang Selalu Ada — 19 Desember</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;color:#fff7ec;background:linear-gradient(180deg,#1d0f2b 0%,#3a1c44 34%,#6d3550 66%,#a85a58 100%);min-height:100svh;overflow-x:hidden}
+#spark{position:fixed;inset:0;pointer-events:none;z-index:60}
+.screen{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 24px calc(36px + env(safe-area-inset-bottom));position:relative}
+.hidden{display:none!important}
+#greet{font-style:italic;font-size:17px;color:#ffe1be;letter-spacing:.04em;margin-bottom:16px}
+.coverwrap{position:relative;width:min(76vw,330px);margin-bottom:8px}
+.coverwrap img{width:100%;display:block;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#seal{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8b4a0,#b84a5e 55%,#8e2f45);display:flex;align-items:center;justify-content:center;font-style:italic;font-size:30px;color:#ffe9d6;box-shadow:0 8px 24px rgba(0,0,0,.45),inset 0 0 0 4px rgba(255,233,214,.25);transition:transform .55s ease,opacity .55s ease}
+#seal.broken{transform:translate(-50%,-50%) scale(1.7) rotate(24deg);opacity:0}
+#plane{position:fixed;left:-70px;top:34vh;font-size:44px;z-index:70;pointer-events:none;opacity:0;color:#fff7ec;text-shadow:0 4px 18px rgba(0,0,0,.4)}
+#plane.fly{animation:fly 1.5s ease-in-out forwards}
+@keyframes fly{0%{opacity:0;transform:translate(0,30px) rotate(8deg)}15%{opacity:1}100%{opacity:0;transform:translate(112vw,-26vh) rotate(-14deg)}}
+h1{font-style:italic;font-weight:400;font-size:clamp(34px,10vw,56px);line-height:1.22;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.date{margin-top:18px;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.42em;text-indent:.42em;font-size:13px;color:#ffe1be}
+.hint{margin-top:14px;font-style:italic;font-size:16px;color:rgba(255,240,222,.85)}
+button{margin-top:34px;cursor:pointer;font-family:Georgia,serif;font-size:20px;font-style:italic;color:#2c1530;background:linear-gradient(180deg,#f6ddae,#eec27f);border:1px solid rgba(255,240,210,.8);border-radius:999px;padding:16px 44px;box-shadow:0 10px 34px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98)}
+#player{background:#12081c;padding:0}
+#player video{width:100%;height:100svh;object-fit:contain;background:#12081c;display:block}
+#after{justify-content:flex-start;padding-top:56px}
+.letter{max-width:560px;width:100%;background:linear-gradient(180deg,#fdf7ea,#f7ecd6);color:#40263a;border-radius:14px;padding:38px 30px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+.letter h2{font-style:italic;font-weight:400;font-size:28px;text-align:center;margin-bottom:22px}
+.letter p{font-size:18px;line-height:1.75;margin-bottom:16px;opacity:0;transform:translateY(8px);transition:opacity .9s ease,transform .9s ease}
+.letter p.on{opacity:1;transform:none}
+.letter .sign{font-style:italic;text-align:right;margin-top:26px}
+.galtitle{margin:52px 0 6px;font-style:italic;font-weight:400;font-size:30px}
+.galhint{font-style:italic;color:rgba(255,240,222,.8);margin-bottom:22px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:100%;max-width:560px}
+@media(min-width:640px){.gallery{grid-template-columns:repeat(3,1fr)}}
+figure{position:relative;border-radius:12px;overflow:hidden;background:#2c1530;box-shadow:0 12px 30px rgba(0,0,0,.4);cursor:pointer;-webkit-tap-highlight-color:transparent}
+figure img{width:100%;height:210px;object-fit:cover;display:block}
+figcaption{position:absolute;inset:auto 0 0 0;padding:26px 12px 12px;background:linear-gradient(180deg,transparent,rgba(24,10,32,.92));font-style:italic;font-size:15px;line-height:1.45;opacity:0;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease;text-align:left}
+figure.note figcaption{opacity:1;transform:none}
+#lightbox{position:fixed;inset:0;background:rgba(10,4,18,.94);z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px}
+#lightbox img{max-width:100%;max-height:78svh;border-radius:12px}
+#lightbox p{margin-top:16px;font-style:italic;font-size:17px;text-align:center}
+footer{margin-top:44px;font-size:11px;opacity:.55;font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
+.heart{position:fixed;bottom:-40px;z-index:65;pointer-events:none;color:#f3a7b8;animation:rise linear forwards;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+@keyframes rise{to{transform:translateY(-112svh) rotate(24deg);opacity:0}}
+.dust{position:fixed;border-radius:50%;background:rgba(255,226,180,.7);pointer-events:none;animation:float linear infinite;z-index:1}
+@keyframes float{from{transform:translateY(12vh);opacity:0}12%{opacity:.8}88%{opacity:.55}to{transform:translateY(-108vh);opacity:0}}
+#egg{position:fixed;left:50%;top:16vh;transform:translateX(-50%);z-index:75;background:rgba(44,21,48,.88);border:1px solid rgba(240,210,155,.7);color:#ffe9d6;padding:12px 26px;border-radius:999px;font-style:italic;font-size:19px;opacity:0;pointer-events:none;transition:opacity .5s ease;white-space:nowrap}
+#egg.on{opacity:1}
+</style>
+</head>
+<body>
+<canvas id="spark"></canvas>
+<div id="plane">✈</div>
+<div id="egg">Eyza ♥ Ravin</div>
+
+<section class="screen" id="opening">
+  <p id="greet">Selamat malam, Sayang</p>
+  <div class="coverwrap">
+    <img src="cover.jpg" alt="Buku Untuk Istriku Laela, yang Selalu Ada">
+    <div id="seal">L</div>
+  </div>
+  <h1 id="title">Untuk Istriku Laela,<br>yang Selalu Ada</h1>
+  <div class="date">19 DESEMBER</div>
+  <p class="hint">Ada sesuatu buat kamu. Pakai earphone ya.</p>
+  <button id="openBtn" type="button">Buka, Sayang</button>
+</section>
+
+<section class="screen hidden" id="player">
+  <video id="film" src="video.mp4" poster="poster.jpg" playsinline preload="auto" controls></video>
+</section>
+
+<section class="screen hidden" id="after">
+  <div class="letter" id="letter">
+    <h2>Untuk Istriku Laela, yang Selalu Ada</h2>
+    <p>Selamat ulang tahun, Laela sayang.</p>
+    <p>Tahun ini bukan tahun yang gampang buat kita. Ada hari aku merasa gagal. Ada malam aku bertanya, sampai kapan?</p>
+    <p>Tapi di semua hari itu... kamu tetap di sini.</p>
+    <p>Kamu tetap bangun pagi. Tetap mengurus anak-anak. Tetap menemaniku. Bahkan saat aku sendiri belum percaya pada diriku.</p>
+    <p>Aku mungkin belum bisa memberi hidup yang dulu kujanjikan. Tapi aku tidak berhenti. Aku masih berjuang.</p>
+    <p>Alasan terbesarku: kamu, Eyza, dan Ravin.</p>
+    <p>Terima kasih sudah sabar. Terima kasih sudah tetap memilih kita, setiap hari.</p>
+    <p>Semoga tahun depan giliran kamu yang dibahagiakan. Dan aku mau jadi orang yang membuat itu terjadi.</p>
+    <p>Selamat ulang tahun, Mami Laela. Sayang Mami.</p>
+    <p>Aku sayang kamu. Hari ini, besok, dan di semua tahun yang kita lewati bersama.</p>
+    <p class="sign">— Suamimu</p>
+  </div>
+
+  <h2 class="galtitle">Halaman-halaman kita</h2>
+  <p class="galhint">Ketuk fotonya, ada catatan kecil di baliknya.</p>
+  <div class="gallery" id="gallery"></div>
+
+  <button id="replayBtn" type="button">Putar lagi</button>
+  <footer>Musik: “Meditation Impromptu 01” — Kevin MacLeod (incompetech.com), CC BY 4.0</footer>
+</section>
+
+<div id="lightbox" class="hidden"><img id="lbImg" alt=""><p id="lbNote"></p></div>
+
+<script>
+var notes=[
+"Hari kamu jadi istriku. Sampai sekarang masih deg-degan lihatnya.",
+"Senyum ini yang bikin aku pulang selalu pengen cepat.",
+"Ketawa kita yang paling lepas. Simpan terus ya, Sayang.",
+"Cantiknya nggak pernah libur.",
+"Tatapan Mami ke anaknya. Ini foto favoritku.",
+"Meja kecil, keluarga kecil, bahagia yang besar.",
+"Balon jerapah dan kue kecil — ulang tahun yang sederhana, cintanya nggak.",
+"Si kecil yang bikin rumah nggak pernah sepi.",
+"Di troli belanja pun dia tetap bintang utama.",
+"Alasan terbesarku: kamu, Eyza, dan Ravin.",
+"Terima kasih sudah tetap memilih kita, setiap hari.",
+"Hari kamu bersinar. Aku bangga banget sama kamu.",
+"Hari lamaran kita. Cincinnya kecil, janjinya seumur hidup.",
+"Selamat ulang tahun, Mami Laela. Sayang Mami.",
+"Keluarga kita, ketawa kita. Ini rumahku.",
+"Ravin dan kolam ikannya — penutup paling manis."];
+var gal=document.getElementById('gallery');
+notes.forEach(function(note,i){
+  var f=document.createElement('figure');
+  var n=('0'+(i+1)).slice(-2);
+  f.innerHTML='<img loading="lazy" src="gallery/foto-'+n+'.jpg" alt="Foto keluarga '+(i+1)+'"><figcaption>'+note+'</figcaption>';
+  var taps=0,timer=null;
+  f.addEventListener('click',function(){
+    taps++;
+    if(!f.classList.contains('note')){f.classList.add('note');taps=0;return;}
+    clearTimeout(timer);
+    timer=setTimeout(function(){taps=0;},350);
+    if(taps>=2){
+      taps=0;
+      document.getElementById('lbImg').src='gallery/foto-'+n+'.jpg';
+      document.getElementById('lbNote').textContent=note;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+  });
+  gal.appendChild(f);
+});
+document.getElementById('lightbox').addEventListener('click',function(){this.classList.add('hidden');});
+
+var h=new Date().getHours();
+document.getElementById('greet').textContent=
+  h<4?'Belum tidur, Sayang?':h<11?'Selamat pagi, Sayang':h<15?'Selamat siang, Sayang':h<19?'Selamat sore, Sayang':'Selamat malam, Sayang';
+
+for(var i=0;i<34;i++){
+  var d=document.createElement('div');d.className='dust';
+  var s=2+Math.random()*3.5;
+  d.style.width=d.style.height=s+'px';
+  d.style.left=(Math.random()*100)+'vw';d.style.top=(100+Math.random()*10)+'vh';
+  d.style.animationDuration=(11+Math.random()*14)+'s';
+  d.style.animationDelay=(-Math.random()*18)+'s';d.style.opacity='0';
+  document.body.appendChild(d);
+}
+
+var opening=document.getElementById('opening'),player=document.getElementById('player'),
+    after=document.getElementById('after'),film=document.getElementById('film');
+function show(el){[opening,player,after].forEach(function(s){s.classList.add('hidden');});el.classList.remove('hidden');window.scrollTo(0,0);}
+function playFilm(){
+  show(player);film.currentTime=0;
+  var p=film.play();if(p&&p.catch)p.catch(function(){});
+  var req=player.requestFullscreen||player.webkitRequestFullscreen;
+  if(req){try{req.call(player);}catch(e){}}
+}
+document.getElementById('openBtn').addEventListener('click',function(){
+  document.getElementById('seal').classList.add('broken');
+  var pl=document.getElementById('plane');
+  pl.classList.remove('fly');void pl.offsetWidth;pl.classList.add('fly');
+  setTimeout(playFilm,1150);
+});
+document.getElementById('replayBtn').addEventListener('click',playFilm);
+
+function hearts(n){
+  for(var i=0;i<n;i++){
+    var el=document.createElement('div');el.className='heart';
+    el.textContent=Math.random()<0.5?'♥':'❀';
+    el.style.left=(4+Math.random()*92)+'vw';
+    el.style.fontSize=(16+Math.random()*26)+'px';
+    el.style.animationDuration=(3.4+Math.random()*2.6)+'s';
+    el.style.animationDelay=(Math.random()*1.1)+'s';
+    el.style.opacity='0.9';
+    document.body.appendChild(el);
+    (function(e){setTimeout(function(){e.remove();},7200);})(el);
+  }
+}
+film.addEventListener('ended',function(){
+  if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();
+  show(after);hearts(26);
+  var ps=document.querySelectorAll('#letter p');
+  ps.forEach(function(p,i){p.classList.remove('on');setTimeout(function(){p.classList.add('on');},350+i*650);});
+});
+
+var titleTaps=0,titleTimer=null;
+document.getElementById('title').addEventListener('click',function(){
+  titleTaps++;clearTimeout(titleTimer);
+  titleTimer=setTimeout(function(){titleTaps=0;},900);
+  if(titleTaps>=3){
+    titleTaps=0;hearts(40);
+    var egg=document.getElementById('egg');egg.classList.add('on');
+    setTimeout(function(){egg.classList.remove('on');},3200);
+  }
+});
+
+var cv=document.getElementById('spark'),ctx=cv.getContext('2d'),parts=[];
+function sizeCv(){cv.width=innerWidth;cv.height=innerHeight;}
+sizeCv();addEventListener('resize',sizeCv);
+var last=0;
+function sparkle(x,y){
+  var now=performance.now();if(now-last<24)return;last=now;
+  for(var i=0;i<3;i++)parts.push({x:x,y:y,vx:(Math.random()-.5)*.7,vy:-.4-Math.random()*.8,life:1,r:1.4+Math.random()*2.4});
+  if(parts.length>240)parts.splice(0,parts.length-240);
+}
+addEventListener('pointermove',function(e){sparkle(e.clientX,e.clientY);},{passive:true});
+addEventListener('touchmove',function(e){if(e.touches[0])sparkle(e.touches[0].clientX,e.touches[0].clientY);},{passive:true});
+(function loop(){
+  ctx.clearRect(0,0,cv.width,cv.height);
+  parts=parts.filter(function(p){return p.life>0;});
+  parts.forEach(function(p){
+    p.x+=p.vx;p.y+=p.vy;p.life-=.022;
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);
+    ctx.fillStyle='rgba(240,210,155,'+(p.life*.85)+')';ctx.fill();
+  });
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
